@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous - ACME Agence</title>
+    <meta name="description" content="Contactez ACME Agence pour discuter de votre prochain projet de communication et de design.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles spécifiques au formulaire pour le rendre plus professionnel */
+        .contact-form-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: var(--color-light);
+            padding: 3rem;
+            border-radius: var(--radius-small);
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-family: var(--font-body);
+            transition: border-color 0.3s ease;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--color-primary);
+            outline: none;
+        }
+
+        .contact-info-card {
+            padding: 2rem;
+            text-align: center;
+            background-color: var(--color-primary);
+            color: var(--color-light);
+            border-radius: var(--radius-small);
+            margin-top: 2rem;
+        }
+        .contact-info-card i {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" class="digital" width="120">
+                <span class="logo-text"><h1>Com'lab</h1></span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portefolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-link active primary-cta">Contact</a></li>
+                </ul>
+                <button class="hamburger" aria-label="Ouvrir le menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="page-hero" class="section hero-small bg-secondary">
+            <div class="container">
+                <h1 class="fade-in">Commençons Votre Projet.</h1>
+                <p class="fade-in delay-1">Nous sommes impatients de donner vie à vos idées.</p>
+            </div>
+        </section>
+
+        <section id="contact-form-section" class="section">
+            <div class="container">
+                <div class="contact-form-container slide-in">
+                    <form class="contact-form" action="/submit-form" method="POST">
+                        <label for="name">Nom Complet *</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">Adresse E-mail *</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="subject">Sujet de la demande</label>
+                        <input type="text" id="subject" name="subject">
+
+                        <label for="message">Votre Message *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+
+                        <button type="submit" class="cta-button">Envoyer le Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-card scale-up delay-1">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123, A venue Université de kara , Kara, Togo</p>
+                    <i class="fas fa-phone-alt"></i>
+                    <p>+22890265486/97815885</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="about.html">À propos</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Mentions Légales</a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Lien vers Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Lien vers LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>&copy; 2025 ACME Agence. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
